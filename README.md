@@ -16,7 +16,13 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.7
+## Mới trong 1.1.8
+
+Nhấn **Ctrl+2** và chọn chân dung hàng xóm để xem mức thân thiết, quà yêu thích, sở thích và những món nên tránh. Bảng mới bỏ ô tìm kiếm, thông tin túi đồ và các nút đánh dấu thủ công.
+
+Khi trò chuyện, Orbit tìm bình tim trong cửa sổ game và đọc số trên bình cùng tên hàng xóm. Bật **quét chữ** trong Cài đặt và để cửa sổ game ở phía trước. Nếu chưa đọc được, tim sẽ có màu xám. Nếu đã đọc được, Orbit nhớ kết quả gần nhất cho từng hàng xóm trên từng hành tinh. Bình tim có thể chỉ xuất hiện ở một số lựa chọn hội thoại.
+
+## Tự động cập nhật
 
 Từ bản 1.1.7, khi tải và xác minh xong bản mới, Orbit tự thay tệp EXE đang chạy rồi mở lại từ đúng đường dẫn đó. Tên tệp giữ nguyên, kể cả khi bạn đã đổi tên. Nếu có nhiều bản ở các thư mục khác nhau, chỉ bản đang chạy được cập nhật.
 
@@ -57,6 +63,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+In 1.1.8, press **Ctrl+2** and select a portrait to see friendship and gift preferences. With OCR enabled and the game in focus, Orbit reads the number on the heart bottle during conversations. Gray hearts indicate an unknown level. Orbit remembers the latest successful reading per neighbor and planet.
 
 Starting with 1.1.7, Orbit replaces the running EXE and restarts automatically at the same path after verifying the update. Other copies stay unchanged. For versions through 1.1.6, exit and reopen the same file once after the download completes.
 

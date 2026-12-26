@@ -1,19 +1,26 @@
 # Petit Orbit
 
-Overlay tiếng Việt cho Petit Planet trên Windows 11 x64. Dự án cộng đồng, không liên kết với nhà phát hành game.
+Overlay tiếng Việt cho Petit Planet trên Windows 11 x64, viết bằng Rust.
 
-**[Tải Petit Orbit cho Windows (.zip)](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest/download/Petit-Orbit-Windows-x64.zip)** · [Xem các phiên bản](https://github.com/TheEndIsKami/Petit-Orbit/releases)
+**[Tải Petit Orbit.exe](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest/download/Petit-Orbit.exe)** · [Xem bản phát hành](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest)
 
-1. Giải nén toàn bộ ZIP vào thư mục riêng mà bạn có quyền ghi, ví dụ Documents.
-2. Mở **Petit Orbit.exe** bằng quyền thường. Giữ thư mục **_internal** bên cạnh file chạy.
-3. Vào Petit Planet ở chế độ cửa sổ. Nhấn **F9** để mở bảng hoặc **F12** để tạm dừng. Bấm chuột phải vào biểu tượng ở khay hệ thống để kiểm tra cập nhật hoặc thoát.
+Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thường và vào Petit Planet ở chế độ cửa sổ. Không cần cài Python, Rust hay giải nén thư viện.
 
-Petit Orbit hỗ trợ tra cứu vật phẩm, quà hàng xóm, theo dõi công việc, nhận diện hình ảnh game, hỗ trợ câu cá và xem YouTube Shorts. Hỗ trợ câu có thể gửi thao tác chuột vào game khi bật. Hãy kiểm tra quy định của trò chơi trước khi sử dụng.
+| Phím | Thao tác |
+| --- | --- |
+| F9 | Mở hoặc thu bảng điều khiển |
+| F10 | Bật hoặc tắt YouTube Shorts |
+| ↑ / ↓ | Xem video trước hoặc sau khi Shorts đang mở |
+| F12 | Tạm dừng hoặc tiếp tục overlay |
+
+Tra cứu sinh vật, vật phẩm, công thức và quà hàng xóm. Theo dõi việc hằng ngày, vườn, giá chợ và bộ sưu tập. Bật hỗ trợ câu bằng biểu tượng cần câu. Tính năng này có thể gửi thao tác chuột vào game. Hãy kiểm tra quy định trò chơi trước khi sử dụng.
+
+Giữ vùng cần câu hiển thị rõ nếu Windows chặn việc đọc game chạy nền. OCR dùng thành phần nhận diện chữ của Windows. Shorts dùng Chrome hoặc Edge có sẵn.
 
 ## Cập nhật
 
-Từ 2.5.0, ứng dụng kiểm tra GitHub Releases khi mở và mỗi 6 giờ. Khi có bản mới, ứng dụng tự tải, xác minh chữ ký và mã SHA-256, rồi thông báo ở khay hệ thống. Chọn **Thoát Petit Orbit**, đợi vài giây và mở lại như bình thường. Nếu không cập nhật được, tải ZIP mới và giải nén vào thư mục mới.
+Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Bản mới được tải tự động, kiểm tra chữ ký Ed25519 của thông tin cập nhật và đối chiếu SHA-256 của EXE. Thoát từ khay hệ thống để áp dụng, sau đó mở lại ứng dụng. Không cần tài khoản GitHub.
 
-Người dùng Orbit đời cũ cần thoát bản cũ và tải ZIP một lần. Cài đặt và tiến trình vẫn nằm trong `%LOCALAPPDATA%\PetitOrbit`. Không cần tài khoản GitHub. Chữ ký cập nhật không phải chữ ký Windows Authenticode.
+Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
-Hình minh họa vật phẩm tham khảo từ [GamesDB](https://gamesdb.gg/petit-planet/vi/). Hình ảnh và nhãn hiệu thuộc các chủ sở hữu tương ứng.
+Dự án cộng đồng độc lập. Hình minh họa vật phẩm tham khảo từ [GamesDB](https://gamesdb.gg/petit-planet/vi/). Hình ảnh và nhãn hiệu thuộc các chủ sở hữu tương ứng.

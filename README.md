@@ -16,7 +16,14 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.4
+## Mới trong 1.1.5
+
+- **Khám phá** giữ lại ảnh vừa xem để giảm nháy khi cuộn danh sách. Khi bộ nhớ đệm đầy, Orbit chỉ loại ảnh lâu nhất chưa được dùng lại.
+- **Quay và chụp overlay** mặc định tắt. Nhấn **Ctrl+7**, bật **Cho phép quay và chụp overlay**. Orbit ghi nhớ lựa chọn này.
+
+Trong OBS, dùng **Display Capture** và chọn màn hình đang chạy game để ghi cả game lẫn Orbit. **Window Capture** và **Game Capture** có thể bỏ qua overlay. Hãy kiểm tra khung hình trước khi phát trực tiếp vì Display Capture có thể ghi cả thông báo và cửa sổ khác.
+
+## Gợi ý quà tặng
 
 Khi bạn trò chuyện với một trong 10 hàng xóm có trong sổ tay, Orbit đọc tên trên khung thoại và hiện ảnh quà yêu thích, những thứ họ thích và không thích. Thẻ tự ẩn khi hết hội thoại. Nhấn **Ctrl+2** để xem chi tiết. Tính năng này cần bật quét chữ trong Cài đặt và hoạt động cả khi đồng hồ HUD đang tắt.
 
@@ -39,6 +46,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Bản mới được t
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+Version 1.1.5 keeps recently viewed images in memory to reduce flicker in Explore. To record Orbit, enable overlay capture in **Ctrl+7** and select the game monitor in OBS **Display Capture**. This option is off by default. Check the preview for private windows and notifications before streaming.
 
 Download the EXE above to a writable folder and launch as a regular user. Run Petit Planet in windowed mode. Only **Neighbors** and **Explore** appear by default. Use **Ctrl+7** or the system tray to open Settings. Toolbar choices are saved locally. Fishing assist is off by default and only available in Settings. When enabled, it can send mouse input to the game in the background.
 

@@ -1,6 +1,6 @@
 # Petit Orbit
 
-Overlay tiếng Việt cho Petit Planet trên Windows 11 x64, viết bằng Rust.
+Overlay cho Petit Planet trên Windows 11 x64, viết bằng Rust. Hỗ trợ tiếng Việt và tiếng Anh.
 
 **[Tải Petit Orbit.exe](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest/download/Petit-Orbit.exe)** · [Xem bản phát hành](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest)
 
@@ -9,11 +9,19 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | Phím | Thao tác |
 | --- | --- |
 | F9 | Mở hoặc thu bảng điều khiển |
+| Ctrl+2 / Ctrl+6 | Hàng xóm / Khám phá |
+| Ctrl+7 | Cài đặt, kể cả sau khi ẩn hết biểu tượng |
 | F10 | Bật hoặc tắt YouTube Shorts |
 | ↑ / ↓ | Xem video trước hoặc sau khi Shorts đang mở |
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 
-Tra cứu sinh vật, vật phẩm, công thức và quà hàng xóm. Theo dõi việc hằng ngày, vườn, giá chợ và bộ sưu tập. Bật hỗ trợ câu bằng biểu tượng cần câu. Tính năng này có thể gửi thao tác chuột vào game. Hãy kiểm tra quy định trò chơi trước khi sử dụng.
+## Mới trong 1.1
+
+Thanh công cụ mặc định chỉ hiện **Hàng xóm** và **Khám phá**. Mở **Cài đặt** bằng Ctrl+7 hoặc nhấp phải vào biểu tượng ở khay hệ thống để chọn từng biểu tượng và đồng hồ HUD. Orbit tự lưu lựa chọn trên máy.
+
+**Hỗ trợ câu cá** mặc định tắt. Chỉ có thể bật và tắt trong Cài đặt. Khi bật, tính năng này có thể gửi thao tác chuột vào game ngay cả khi chuyển cửa sổ. Hãy kiểm tra quy định trò chơi trước khi sử dụng.
+
+Khi game ở phía trước, Orbit dùng Windows OCR để nhận diện tiếng Việt hoặc tiếng Anh trên màn hình. Giao diện dùng tiếng Anh khi chưa nhận diện được. Mở màn hình chính của game và bật quét chữ để Orbit nhận diện lại.
 
 Giữ vùng cần câu hiển thị rõ nếu Windows chặn việc đọc game chạy nền. OCR dùng thành phần nhận diện chữ của Windows. Shorts dùng Chrome hoặc Edge có sẵn.
 
@@ -22,5 +30,11 @@ Giữ vùng cần câu hiển thị rõ nếu Windows chặn việc đọc game 
 Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Bản mới được tải tự động, kiểm tra chữ ký Ed25519 của thông tin cập nhật và đối chiếu SHA-256 của EXE. Thoát từ khay hệ thống để áp dụng, sau đó mở lại ứng dụng. Không cần tài khoản GitHub.
 
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
+
+## English
+
+Download the EXE above to a writable folder and launch as a regular user. Run Petit Planet in windowed mode. Only **Neighbors** and **Explore** appear by default. Use **Ctrl+7** or the system tray to open Settings. Toolbar choices are saved locally. Fishing assist is off by default and only available in Settings. When enabled, it can send mouse input to the game in the background.
+
+Windows OCR reads the foreground game locally to select Vietnamese or English, with English as the fallback. Orbit checks GitHub on launch and every six hours. Exit Orbit to apply verified updates.
 
 Dự án cộng đồng độc lập. Hình minh họa vật phẩm tham khảo từ [GamesDB](https://gamesdb.gg/petit-planet/vi/). Hình ảnh và nhãn hiệu thuộc các chủ sở hữu tương ứng.

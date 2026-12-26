@@ -16,7 +16,14 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.8
+## Mới trong 1.1.9
+
+- Nhấn **Ctrl+7 → Ngôn ngữ Orbit** để chọn **Tự động**, **Tiếng Việt** hoặc **English**. Lựa chọn được lưu trên máy.
+- Ở chế độ Tự động, Orbit đọc tối đa 5 mẫu đầu tiên khi game ở phía trước. Khi 3 mẫu cùng kết quả, Orbit chốt sớm và ngừng nhận diện ngôn ngữ đến hết phiên. Nếu hai ngôn ngữ có số phiếu bằng nhau hoặc không có tín hiệu, Orbit dùng tiếng Anh.
+- Đã ẩn Quét hình và bỏ Sổ tay. Ctrl+4 và Ctrl+5 được trả lại cho game. Chợ Xanh vẫn có trong Khám phá. Dữ liệu cũ được giữ trên máy.
+- Ảnh quà và vật phẩm giữ nguyên kích thước khi rê chuột. Chú thích tên bị cắt chỉ hiện khi dừng chuột trên ô.
+
+## Hàng xóm
 
 Nhấn **Ctrl+2** và chọn chân dung hàng xóm để xem mức thân thiết, quà yêu thích, sở thích và những món nên tránh. Bảng mới bỏ ô tìm kiếm, thông tin túi đồ và các nút đánh dấu thủ công.
 
@@ -52,7 +59,7 @@ Thanh công cụ mặc định chỉ hiện **Hàng xóm** và **Khám phá**. M
 
 **Hỗ trợ câu cá** mặc định tắt. Khi bật, tính năng này có thể gửi thao tác chuột vào game ngay cả khi chuyển cửa sổ. Helper chỉ tự giật với phiên bản game đã xác minh. Sau khi game cập nhật, bạn có thể cần bản Helper mới. Hãy kiểm tra quy định trò chơi trước khi sử dụng.
 
-Khi game ở phía trước, Orbit dùng Windows OCR để nhận diện tiếng Việt hoặc tiếng Anh trên màn hình. Giao diện dùng tiếng Anh khi chưa nhận diện được. Mở màn hình chính của game và bật quét chữ để Orbit nhận diện lại.
+Để nhận diện lại trong cùng phiên, mở màn hình chính của game, bật quét chữ, chọn một ngôn ngữ cụ thể rồi chọn lại **Tự động**. Bạn có thể chọn Tiếng Việt hoặc English ngay cả khi đã tắt quét chữ. Các tính năng đọc hội thoại và tiến độ vẫn dùng OCR độc lập với lựa chọn ngôn ngữ.
 
 Giữ vùng cần câu hiển thị rõ nếu Windows chặn việc đọc game chạy nền. OCR dùng thành phần nhận diện chữ của Windows. Shorts dùng Chrome hoặc Edge có sẵn.
 
@@ -63,6 +70,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+In 1.1.9, choose **Auto**, **Tiếng Việt** or **English** under **Ctrl+7 → Orbit language**. Auto uses up to five initial samples, then keeps the language for the session. Scan is hidden, Notebook has been removed, and Ctrl+4 and Ctrl+5 are available to the game again. Greenmarket remains in Explore.
 
 In 1.1.8, press **Ctrl+2** and select a portrait to see friendship and gift preferences. With OCR enabled and the game in focus, Orbit reads the number on the heart bottle during conversations. Gray hearts indicate an unknown level. Orbit remembers the latest successful reading per neighbor and planet.
 

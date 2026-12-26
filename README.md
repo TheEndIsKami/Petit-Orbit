@@ -16,7 +16,13 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.6
+## Mới trong 1.1.7
+
+Từ bản 1.1.7, khi tải và xác minh xong bản mới, Orbit tự thay tệp EXE đang chạy rồi mở lại từ đúng đường dẫn đó. Tên tệp giữ nguyên, kể cả khi bạn đã đổi tên. Nếu có nhiều bản ở các thư mục khác nhau, chỉ bản đang chạy được cập nhật.
+
+**Nếu đang dùng 1.1.6 trở về trước**, hãy thoát Orbit sau khi tải xong và mở lại cùng tệp để hoàn tất lần chuyển sang 1.1.7. Các lần sau Orbit sẽ tự mở lại.
+
+## Thanh công cụ và hội thoại
 
 - **Thanh công cụ** đổi màu phím tắt và tên khi rê chuột. Biểu tượng giữ nguyên kích thước để tránh làm nháy cả cửa sổ.
 - **Thẻ quà tặng** giữ tên hàng xóm tối đa 2 giây khi khung thoại còn hiện nhưng Orbit tạm thời đọc hụt tên. Khi nhận ra người khác, thẻ đổi ngay. Khi khung thoại biến mất liên tục khoảng nửa giây, thẻ tự ẩn.
@@ -46,19 +52,19 @@ Giữ vùng cần câu hiển thị rõ nếu Windows chặn việc đọc game 
 
 ## Cập nhật
 
-Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Bản mới được tải tự động, kiểm tra chữ ký Ed25519 của thông tin cập nhật và đối chiếu SHA-256 của EXE. Thoát từ khay hệ thống để áp dụng, sau đó mở lại ứng dụng. Không cần tài khoản GitHub.
+Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ ký Ed25519 của thông tin cập nhật và đối chiếu SHA-256 của EXE trước khi tự khởi động lại. Hãy chạy ứng dụng bằng quyền thường trong thư mục bạn có quyền ghi. Không cần tài khoản GitHub.
 
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
 
-Version 1.1.6 uses color highlights on hover to keep the toolbar shape stable. Gift cards tolerate brief gaps in name recognition and switch immediately when a different neighbor is recognized.
+Starting with 1.1.7, Orbit replaces the running EXE and restarts automatically at the same path after verifying the update. Other copies stay unchanged. For versions through 1.1.6, exit and reopen the same file once after the download completes.
 
 To record Orbit, enable overlay capture in **Ctrl+7** and select the game monitor in OBS **Display Capture**. This option is off by default. Check the preview for private windows and notifications before streaming.
 
 Download the EXE above to a writable folder and launch as a regular user. Run Petit Planet in windowed mode. Only **Neighbors** and **Explore** appear by default. Use **Ctrl+7** or the system tray to open Settings. Toolbar choices are saved locally. Fishing assist is off by default and only available in Settings. When enabled, it can send mouse input to the game in the background.
 
-Windows OCR reads the foreground game locally to select Vietnamese or English, with English as the fallback. Orbit checks GitHub on launch and every six hours. Exit Orbit to apply verified updates.
+Windows OCR reads the foreground game locally to select Vietnamese or English, with English as the fallback. Orbit checks GitHub on launch and every six hours.
 
 During conversations, Orbit shows favorite gifts, likes and dislikes for 10 supported neighbors. Press **Ctrl+2** for details. The optional Fishing Helper requires administrator approval to install in Program Files and register an on-demand elevated task. You can skip setup and install or remove it later via **Ctrl+7**. Automatic reeling requires a verified game build.
 

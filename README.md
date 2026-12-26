@@ -16,7 +16,12 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.5
+## Mới trong 1.1.6
+
+- **Thanh công cụ** đổi màu phím tắt và tên khi rê chuột. Biểu tượng giữ nguyên kích thước để tránh làm nháy cả cửa sổ.
+- **Thẻ quà tặng** giữ tên hàng xóm tối đa 2 giây khi khung thoại còn hiện nhưng Orbit tạm thời đọc hụt tên. Khi nhận ra người khác, thẻ đổi ngay. Khi khung thoại biến mất liên tục khoảng nửa giây, thẻ tự ẩn.
+
+## Hình ảnh và quay màn hình
 
 - **Khám phá** giữ lại ảnh vừa xem để giảm nháy khi cuộn danh sách. Khi bộ nhớ đệm đầy, Orbit chỉ loại ảnh lâu nhất chưa được dùng lại.
 - **Quay và chụp overlay** mặc định tắt. Nhấn **Ctrl+7**, bật **Cho phép quay và chụp overlay**. Orbit ghi nhớ lựa chọn này.
@@ -47,7 +52,9 @@ Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, 
 
 ## English
 
-Version 1.1.5 keeps recently viewed images in memory to reduce flicker in Explore. To record Orbit, enable overlay capture in **Ctrl+7** and select the game monitor in OBS **Display Capture**. This option is off by default. Check the preview for private windows and notifications before streaming.
+Version 1.1.6 uses color highlights on hover to keep the toolbar shape stable. Gift cards tolerate brief gaps in name recognition and switch immediately when a different neighbor is recognized.
+
+To record Orbit, enable overlay capture in **Ctrl+7** and select the game monitor in OBS **Display Capture**. This option is off by default. Check the preview for private windows and notifications before streaming.
 
 Download the EXE above to a writable folder and launch as a regular user. Run Petit Planet in windowed mode. Only **Neighbors** and **Explore** appear by default. Use **Ctrl+7** or the system tray to open Settings. Toolbar choices are saved locally. Fishing assist is off by default and only available in Settings. When enabled, it can send mouse input to the game in the background.
 

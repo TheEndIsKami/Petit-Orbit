@@ -16,7 +16,11 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.9
+## Mới trong 1.1.10
+
+Sửa lỗi bảng và biểu tượng Orbit đôi lúc chuyển đen trong một khung hình khi rê chuột hoặc cuộn danh sách. Orbit vẽ giao diện vào bộ đệm riêng trước khi hiển thị khung hình hoàn chỉnh.
+
+## Ngôn ngữ và thanh công cụ
 
 - Nhấn **Ctrl+7 → Ngôn ngữ Orbit** để chọn **Tự động**, **Tiếng Việt** hoặc **English**. Lựa chọn được lưu trên máy.
 - Ở chế độ Tự động, Orbit đọc tối đa 5 mẫu đầu tiên khi game ở phía trước. Khi 3 mẫu cùng kết quả, Orbit chốt sớm và ngừng nhận diện ngôn ngữ đến hết phiên. Nếu hai ngôn ngữ có số phiếu bằng nhau hoặc không có tín hiệu, Orbit dùng tiếng Anh.
@@ -70,6 +74,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+Version 1.1.10 fixes brief black flashes while hovering or scrolling. Orbit now renders each frame off-screen before displaying it.
 
 In 1.1.9, choose **Auto**, **Tiếng Việt** or **English** under **Ctrl+7 → Orbit language**. Auto uses up to five initial samples, then keeps the language for the session. Scan is hidden, Notebook has been removed, and Ctrl+4 and Ctrl+5 are available to the game again. Greenmarket remains in Explore.
 

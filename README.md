@@ -16,7 +16,12 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.10
+## Mới trong 1.1.11
+
+- Sửa viền đen ở các góc bảng và điều chỉnh độ bo góc theo tỷ lệ hiển thị Windows.
+- Giữ viền vàng liền mạch khi nội dung rộng hơn bảng. Cập nhật vùng hiển thị biểu tượng khi chuyển bảng để tránh sót vệt đen.
+
+## Hiển thị
 
 Sửa lỗi bảng và biểu tượng Orbit đôi lúc chuyển đen trong một khung hình khi rê chuột hoặc cuộn danh sách. Orbit vẽ giao diện vào bộ đệm riêng trước khi hiển thị khung hình hoàn chỉnh.
 
@@ -74,6 +79,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+Version 1.1.11 fixes black corners at different Windows display scales, keeps panel borders intact when content overflows, and updates icon outlines when switching panels.
 
 Version 1.1.10 fixes brief black flashes while hovering or scrolling. Orbit now renders each frame off-screen before displaying it.
 

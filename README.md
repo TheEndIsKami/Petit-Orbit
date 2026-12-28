@@ -10,14 +10,21 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | --- | --- |
 | F9 | Mở hoặc thu bảng điều khiển |
 | Ctrl+1 / Ctrl+2 / Ctrl+3 | Khám phá / Hàng xóm / Hoa |
-| Ctrl+4 / Ctrl+5 | Săn bắt / Hôm nay |
+| Ctrl+4 / Ctrl+5 / Ctrl+6 | Chợ / Hôm nay / Săn bắt |
+| Esc | Đóng bảng Orbit đang mở |
 | Ctrl+7 | Cài đặt, kể cả sau khi ẩn hết biểu tượng |
 | F10 | Bật hoặc tắt YouTube Shorts |
 | ↑ / ↓ | Xem video trước hoặc sau khi Shorts đang mở |
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.14
+## Mới trong 1.1.15
+
+Nhấn **Ctrl+4** để mở [Chợ Xanh](https://gameta.gg/petit-planet/vi/greenmarket/), [Tiệm Glenn](https://gameta.gg/petit-planet/vi/glenns-goods/) hoặc [Giao dịch](https://gameta.gg/petit-planet/vi/trading/) ngay trong Orbit. Chọn đúng máy chủ rồi lọc mặt hàng, so giá và sao chép Mã Trời Sao. Bạn tự quyết định khi nào chia sẻ thông tin với Gameta. Các trang trực tuyến sử dụng Microsoft Edge WebView2 và cần kết nối mạng. **Giá đã lưu** dùng dữ liệu trên máy và vẫn xem được khi ngoại tuyến.
+
+Nhấn **Esc** để đóng bảng hiện tại. **Săn bắt** chuyển sang Ctrl+6.
+
+## Cây lai hoa
 
 Trong **Ctrl+3 → Hoa**, chọn màu đích rồi đọc cây từ trên xuống. Hai hoa nối với nhau tạo ra màu bên dưới. Với Hoa Chuông Sao Giăng, chọn Cách 1 hoặc Cách 2 để xem từng nhánh.
 
@@ -97,7 +104,7 @@ Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, 
 
 Select a target color in Flowers to follow its family tree from top to bottom. Starlace Bellflower has two routes.
 
-Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Hunting and Ctrl+5 for Today.
+Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Market, Ctrl+5 for Today and Ctrl+6 for Hunting. Esc closes the panel. Market embeds Gameta through Microsoft Edge WebView2 and also provides local saved prices.
 
 Open **Ctrl+1 → Codes** to see [Gameta's active codes](https://gameta.gg/petit-planet/codes/), rewards and local expiration times. **Copy** marks a code as claimed on the current planet. Paste it in the game's **Settings → Account → Redemption Code** and uncheck **Claimed** if redemption fails. Orbit refreshes on startup and every six hours, with manual refresh and an offline cache.
 

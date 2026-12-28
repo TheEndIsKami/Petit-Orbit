@@ -9,16 +9,21 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | Phím | Thao tác |
 | --- | --- |
 | F9 | Mở hoặc thu bảng điều khiển |
-| Ctrl+2 / Ctrl+6 | Hàng xóm / Khám phá |
+| Ctrl+1 / Ctrl+2 / Ctrl+3 | Khám phá / Hàng xóm / Hoa |
+| Ctrl+4 / Ctrl+5 | Săn bắt / Hôm nay |
 | Ctrl+7 | Cài đặt, kể cả sau khi ẩn hết biểu tượng |
 | F10 | Bật hoặc tắt YouTube Shorts |
 | ↑ / ↓ | Xem video trước hoặc sau khi Shorts đang mở |
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.12
+## Mới trong 1.1.13
 
-Mở **Ctrl+6 → Mã đổi** để xem phần thưởng, hạn đổi theo giờ máy và các mã mới từ [Gameta](https://gameta.gg/petit-planet/vi/codes/). Chấm đỏ trên biểu tượng Khám phá và tab Mã đổi báo còn mã mới chưa đổi. Nhấn **Sao chép** để chép mã và tự đánh dấu **Đã đổi** trên hành tinh hiện tại. Bạn vẫn cần dán mã trong game ở **Cài đặt → Tài khoản → Mã đổi**. Nếu đổi chưa thành công, hãy bỏ dấu **Đã đổi**.
+Nhấn **Ctrl+3 → Hoa** rồi chọn loài để xem từng cặp hoa bố mẹ và màu có thể lai được. Cẩm nang có 49 cách phối cho 13 loài theo [Gameta](https://gameta.gg/petit-planet/vi/flowers/breeding/), dùng được cả khi ngoại tuyến. Bạn có thể ẩn biểu tượng Hoa trong Ctrl+7.
+
+## Mã đổi
+
+Mở **Ctrl+1 → Mã đổi** để xem phần thưởng, hạn đổi theo giờ máy và các mã mới từ [Gameta](https://gameta.gg/petit-planet/vi/codes/). Chấm đỏ trên biểu tượng Khám phá và tab Mã đổi báo còn mã mới chưa đổi. Nhấn **Sao chép** để chép mã và tự đánh dấu **Đã đổi** trên hành tinh hiện tại. Bạn vẫn cần dán mã trong game ở **Cài đặt → Tài khoản → Mã đổi**. Nếu đổi chưa thành công, hãy bỏ dấu **Đã đổi**.
 
 Orbit đọc trang công khai khi mở, khi đổi ngôn ngữ và mỗi 6 giờ. Nhấn **Làm mới** để kiểm tra ngay. Khi mất kết nối, Orbit giữ danh sách gần nhất và thử lại sau 15 phút. Dấu đã đổi được lưu trên máy. Tình trạng mã thực tế do game xác nhận.
 
@@ -35,7 +40,7 @@ Sửa lỗi bảng và biểu tượng Orbit đôi lúc chuyển đen trong mộ
 
 - Nhấn **Ctrl+7 → Ngôn ngữ Orbit** để chọn **Tự động**, **Tiếng Việt** hoặc **English**. Lựa chọn được lưu trên máy.
 - Ở chế độ Tự động, Orbit đọc tối đa 5 mẫu đầu tiên khi game ở phía trước. Khi 3 mẫu cùng kết quả, Orbit chốt sớm và ngừng nhận diện ngôn ngữ đến hết phiên. Nếu hai ngôn ngữ có số phiếu bằng nhau hoặc không có tín hiệu, Orbit dùng tiếng Anh.
-- Đã ẩn Quét hình và bỏ Sổ tay. Ctrl+4 và Ctrl+5 được trả lại cho game. Chợ Xanh vẫn có trong Khám phá. Dữ liệu cũ được giữ trên máy.
+- Đã ẩn Quét hình và bỏ Sổ tay. Chợ Xanh vẫn có trong Khám phá. Dữ liệu cũ được giữ trên máy.
 - Ảnh quà và vật phẩm giữ nguyên kích thước khi rê chuột. Chú thích tên bị cắt chỉ hiện khi dừng chuột trên ô.
 
 ## Hàng xóm
@@ -86,13 +91,15 @@ Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, 
 
 ## English
 
-In 1.1.12, open **Ctrl+6 → Codes** to see [Gameta's active codes](https://gameta.gg/petit-planet/codes/), rewards and local expiration times. **Copy** marks a code as claimed on the current planet. Paste it in the game's **Settings → Account → Redemption Code** and uncheck **Claimed** if redemption fails. Orbit refreshes on startup and every six hours, with manual refresh and an offline cache.
+Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Hunting and Ctrl+5 for Today.
+
+Open **Ctrl+1 → Codes** to see [Gameta's active codes](https://gameta.gg/petit-planet/codes/), rewards and local expiration times. **Copy** marks a code as claimed on the current planet. Paste it in the game's **Settings → Account → Redemption Code** and uncheck **Claimed** if redemption fails. Orbit refreshes on startup and every six hours, with manual refresh and an offline cache.
 
 Version 1.1.11 fixes black corners at different Windows display scales, keeps panel borders intact when content overflows, and updates icon outlines when switching panels.
 
 Version 1.1.10 fixes brief black flashes while hovering or scrolling. Orbit now renders each frame off-screen before displaying it.
 
-In 1.1.9, choose **Auto**, **Tiếng Việt** or **English** under **Ctrl+7 → Orbit language**. Auto uses up to five initial samples, then keeps the language for the session. Scan is hidden, Notebook has been removed, and Ctrl+4 and Ctrl+5 are available to the game again. Greenmarket remains in Explore.
+In 1.1.9, choose **Auto**, **Tiếng Việt** or **English** under **Ctrl+7 → Orbit language**. Auto uses up to five initial samples, then keeps the language for the session. Scan is hidden, Notebook has been removed. Greenmarket remains in Explore.
 
 In 1.1.8, press **Ctrl+2** and select a portrait to see friendship and gift preferences. With OCR enabled and the game in focus, Orbit reads the number on the heart bottle during conversations. Gray hearts indicate an unknown level. Orbit remembers the latest successful reading per neighbor and planet.
 

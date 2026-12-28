@@ -16,7 +16,13 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.11
+## Mới trong 1.1.12
+
+Mở **Ctrl+6 → Mã đổi** để xem phần thưởng, hạn đổi theo giờ máy và các mã mới từ [Gameta](https://gameta.gg/petit-planet/vi/codes/). Chấm đỏ trên biểu tượng Khám phá và tab Mã đổi báo còn mã mới chưa đổi. Nhấn **Sao chép** để chép mã và tự đánh dấu **Đã đổi** trên hành tinh hiện tại. Bạn vẫn cần dán mã trong game ở **Cài đặt → Tài khoản → Mã đổi**. Nếu đổi chưa thành công, hãy bỏ dấu **Đã đổi**.
+
+Orbit đọc trang công khai khi mở, khi đổi ngôn ngữ và mỗi 6 giờ. Nhấn **Làm mới** để kiểm tra ngay. Khi mất kết nối, Orbit giữ danh sách gần nhất và thử lại sau 15 phút. Dấu đã đổi được lưu trên máy. Tình trạng mã thực tế do game xác nhận.
+
+## Giao diện
 
 - Sửa viền đen ở các góc bảng và điều chỉnh độ bo góc theo tỷ lệ hiển thị Windows.
 - Giữ viền vàng liền mạch khi nội dung rộng hơn bảng. Cập nhật vùng hiển thị biểu tượng khi chuyển bảng để tránh sót vệt đen.
@@ -79,6 +85,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+In 1.1.12, open **Ctrl+6 → Codes** to see [Gameta's active codes](https://gameta.gg/petit-planet/codes/), rewards and local expiration times. **Copy** marks a code as claimed on the current planet. Paste it in the game's **Settings → Account → Redemption Code** and uncheck **Claimed** if redemption fails. Orbit refreshes on startup and every six hours, with manual refresh and an offline cache.
 
 Version 1.1.11 fixes black corners at different Windows display scales, keeps panel borders intact when content overflows, and updates icon outlines when switching panels.
 

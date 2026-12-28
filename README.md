@@ -17,7 +17,11 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.13
+## Mới trong 1.1.14
+
+Trong **Ctrl+3 → Hoa**, chọn màu đích rồi đọc cây từ trên xuống. Hai hoa nối với nhau tạo ra màu bên dưới. Với Hoa Chuông Sao Giăng, chọn Cách 1 hoặc Cách 2 để xem từng nhánh.
+
+## Cẩm nang Hoa
 
 Nhấn **Ctrl+3 → Hoa** rồi chọn loài để xem từng cặp hoa bố mẹ và màu có thể lai được. Cẩm nang có 49 cách phối cho 13 loài theo [Gameta](https://gameta.gg/petit-planet/vi/flowers/breeding/), dùng được cả khi ngoại tuyến. Bạn có thể ẩn biểu tượng Hoa trong Ctrl+7.
 
@@ -90,6 +94,8 @@ Petit Orbit kiểm tra GitHub khi mở và mỗi 6 giờ. Orbit kiểm tra chữ
 Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, chỉ gửi đường dẫn tải EXE.
 
 ## English
+
+Select a target color in Flowers to follow its family tree from top to bottom. Starlace Bellflower has two routes.
 
 Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Hunting and Ctrl+5 for Today.
 

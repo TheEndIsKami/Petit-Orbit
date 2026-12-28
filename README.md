@@ -18,9 +18,11 @@ Lưu file EXE vào thư mục bạn có quyền ghi, mở bằng quyền thườ
 | F12 | Tạm dừng hoặc tiếp tục overlay |
 | Ctrl+Shift+P / Ctrl+Shift+Q | Tạm dừng hoặc tiếp tục / Thoát Orbit khi đang trong game |
 
-## Mới trong 1.1.15
+## Mới trong 1.1.16
 
-Nhấn **Ctrl+4** để mở [Chợ Xanh](https://gameta.gg/petit-planet/vi/greenmarket/), [Tiệm Glenn](https://gameta.gg/petit-planet/vi/glenns-goods/) hoặc [Giao dịch](https://gameta.gg/petit-planet/vi/trading/) ngay trong Orbit. Chọn đúng máy chủ rồi lọc mặt hàng, so giá và sao chép Mã Trời Sao. Bạn tự quyết định khi nào chia sẻ thông tin với Gameta. Các trang trực tuyến sử dụng Microsoft Edge WebView2 và cần kết nối mạng. **Giá đã lưu** dùng dữ liệu trên máy và vẫn xem được khi ngoại tuyến.
+Chọn biểu tượng **Glenn** hoặc nhấn **Ctrl+4**. Orbit vẽ bảng Chợ, ảnh vật phẩm, bộ lọc và thẻ giá bằng Rust. Khi bạn giữ Alt để dùng chuột, Orbit xử lý ngay lúc nhấn vào biểu tượng để game giữ quyền nhận phím. Bấm ô tìm kiếm khi cần nhập chữ.
+
+Nhấn **Ctrl+4** để mở [Chợ Xanh](https://gameta.gg/petit-planet/vi/greenmarket/), [Tiệm Glenn](https://gameta.gg/petit-planet/vi/glenns-goods/) hoặc [Giao dịch](https://gameta.gg/petit-planet/vi/trading/) ngay trong Orbit. Chọn đúng máy chủ rồi lọc mặt hàng, so giá và sao chép Mã Trời Sao. WebView2 đọc nội dung công khai của Gameta ở nền khi mở Chợ. Chọn **Đăng / chia sẻ trên Gameta** để mở trang tương ứng trong trình duyệt. Nếu kết quả cũ hoặc trang thay đổi, nhấn **Tải lại**. Các mục trực tuyến cần mạng. **Giá đã lưu** dùng dữ liệu trên máy và vẫn xem được khi ngoại tuyến.
 
 Nhấn **Esc** để đóng bảng hiện tại. **Săn bắt** chuyển sang Ctrl+6.
 
@@ -104,7 +106,7 @@ Dữ liệu cá nhân nằm trong `%LOCALAPPDATA%\PetitOrbit`. Để chia sẻ, 
 
 Select a target color in Flowers to follow its family tree from top to bottom. Starlace Bellflower has two routes.
 
-Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Market, Ctrl+5 for Today and Ctrl+6 for Hunting. Esc closes the panel. Market embeds Gameta through Microsoft Edge WebView2 and also provides local saved prices.
+Use Ctrl+1 for Explore, Ctrl+2 for Neighbors, Ctrl+3 for the illustrated [flower breeding guide](https://gameta.gg/petit-planet/flowers/breeding/), Ctrl+4 for Market, Ctrl+5 for Today and Ctrl+6 for Hunting. Esc closes the panel. Orbit renders Market in Rust and reads public listings from Gameta in the background using WebView2. Posting and sharing open in your browser. Saved prices are also available offline.
 
 Open **Ctrl+1 → Codes** to see [Gameta's active codes](https://gameta.gg/petit-planet/codes/), rewards and local expiration times. **Copy** marks a code as claimed on the current planet. Paste it in the game's **Settings → Account → Redemption Code** and uncheck **Claimed** if redemption fails. Orbit refreshes on startup and every six hours, with manual refresh and an offline cache.
 

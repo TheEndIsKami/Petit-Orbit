@@ -2,9 +2,9 @@
 
 **🇬🇧 English** | [🇻🇳 Tiếng Việt](README.vi.md)
 
-**An in-game guide for Petit Planet** · Windows 11 x64 · English and Vietnamese
+**An in-game assistant for Petit Planet** · Windows 11 x64 · English and Vietnamese
 
-Find a neighbor’s favorite gifts, plan a flower cross, compare crop prices, or match a quiz picture to three possible answers without leaving the game.
+Press **Ctrl+1**, type `buy eggplant`, and press **Enter**. Orbit Chat looks for sellers on your server and shows the item picture, price, and available stock over the game. You can also ask about gifts, recipes, flower breeding, and where to catch creatures.
 
 [**Download Petit-Orbit.exe**](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest/download/Petit-Orbit.exe) · [Release notes](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest) · [Report a bug](https://github.com/TheEndIsKami/Petit-Orbit/issues)
 
@@ -19,10 +19,24 @@ Petit Orbit is an independent community project. It has no affiliation with the 
 
 1. Download **Petit-Orbit.exe** from [GitHub Releases](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest). Save it in a folder you can write to so Orbit can update itself.
 2. Start Petit Planet in **windowed mode** and run Orbit as a standard user. You can decline the Fishing Helper installation if you only want to use the guides.
-3. With the game in focus, hold **Alt** and click a toolbar icon. Click it again or press **Esc** to close the panel.
-4. Press **Ctrl+7** to choose a language and select which icons appear. Orbit saves your preferences on this computer.
+3. Press **Ctrl+7** to choose a language and **Market server**. Asia is the default. Greenmarket, Glenn’s Goods, and Trading share this setting. Orbit saves it on your PC.
+4. With the game in focus, press **Ctrl+1** and start typing. Pick an illustrated suggestion or press **Enter** to send. Press **Esc** to return to the game.
 
-The toolbar initially shows **Explore, Neighbors, Flowers, and Market**. Even if you hide every icon, **Ctrl+7** still opens Settings.
+## Orbit Chat in version 2.0
+
+A single Chat button sits at the edge of the screen. If you prefer keyboard shortcuts, hide it in **Ctrl+7**.
+
+| Try typing | What to look for |
+| --- | --- |
+| `buy eggplant` | Listings for eggplants on the current page. Seeds have their own search. |
+| `buy eggplant seeds` | Seed prices and sellers at Glenn’s Goods when available. |
+| `What does Yunguo like?` then `What about dislikes?` | Favorite gifts and items to avoid for the same neighbor. |
+| The name of a dish | Cooking equipment, time, kitchen level, and illustrated ingredients. |
+| A flower and its color | Parent flowers, the target color, and a link to the breeding tree. |
+
+Orbit also understands Vietnamese without accents. If you only know part of an item name, start typing it or open **Groups** to browse the catalog. Use **More** to see the remaining matches on the current page. If a search comes up empty, check your server and the exact item name.
+
+Orbit processes questions locally. For seller lookups, it sends item search terms to Gameta through WebView2. Prices and stock may change before you arrive.
 
 ## Shortcuts and features
 
@@ -30,13 +44,13 @@ Use these shortcuts with the game in the foreground.
 
 | Default shortcut | Feature | What you can do |
 | --- | --- | --- |
-| **Ctrl+1** | Explore | Look up items, recipes, ingredients, islands, and redemption codes. |
-| **Ctrl+2** | Neighbors | Check birthdays, friendship levels, favorite gifts, and dislikes. |
-| **Ctrl+3** | Flowers | Pick a target color and see which flowers to cross at each step. |
-| **Ctrl+4** | Market | Compare prices, filter by server, and browse Glenn’s Goods and trade listings. |
+| **Ctrl+1** or **Ctrl+Space** | Orbit Chat | Toggle Chat. The input field gets focus when Chat opens. |
+| **Ctrl+2** | Flowers | See which pairs of flowers produce the target color. |
+| **Ctrl+3** | Market | Compare crop prices and browse Glenn’s Goods and Trading. |
+| **Ctrl+4** | Recipes | Look up recipes, ingredients, items, and redemption codes. |
 | **Ctrl+5** | Today | Track daily tasks and set timers. |
 | **Ctrl+6** | Hunting | Look up creatures and track your collection. |
-| **Ctrl+7** | Settings | Configure language, toolbar icons, text recognition, and fishing assistance. |
+| **Ctrl+7** | Settings | Set your server, language, Chat button, OCR, and fishing preferences. |
 | **F9** | Orbit panel | Open or collapse the panel. |
 | **F10** | YouTube Shorts | Open or close the player. |
 | **↑ / ↓** | Switch videos | Go to the previous or next video while Shorts is open. |
@@ -50,7 +64,7 @@ Use these shortcuts with the game in the foreground.
 
 When Orbit recognizes a neighbor’s name, it shows pictures of their favorite gifts and lists the types of items they like and dislike. When the heart bottle appears, Orbit reads the number on it and saves the latest reading for that neighbor on the current planet.
 
-**Gray hearts** mean Orbit hasn’t read the friendship level yet. Talk to that neighbor and wait for the bottle to appear. You can review the last reading with **Ctrl+2**.
+**Gray hearts** mean Orbit hasn’t read the friendship level yet. Talk to that neighbor and wait for the bottle to appear.
 
 ### Picture quiz
 
@@ -62,9 +76,9 @@ For both types of hints, enable **Windows OCR** in **Ctrl+7**, close the Orbit p
 
 ## Using the guides
 
-- **Redemption codes** · Open **Ctrl+1 → Codes**. A red dot indicates codes you haven’t marked as claimed. **Copy** marks a code as claimed on the current planet. You still need to paste it into the game under **Settings → Account → Redemption Code**. If redemption fails, uncheck **Claimed** in Orbit.
-- **Flower breeding** · Press **Ctrl+3**, select a species, then choose the color you want. Read the tree from top to bottom. Two branches leading to the same flower show which parents to cross.
-- **Market** · Press **Ctrl+4**, choose your server, then click a crop to compare prices. Orbit uses WebView2 to read public listings from Gameta. To post a listing, use the Gameta link in the panel to open your browser. Saved prices remain available offline.
+- **Redemption codes** · Open **Ctrl+4 → Codes**. A red dot indicates codes you haven’t marked as claimed. **Copy** marks a code as claimed on the current planet. You still need to paste it into the game under **Settings → Account → Redemption Code**. If redemption fails, uncheck **Claimed** in Orbit.
+- **Flower breeding** · Press **Ctrl+2**, select a species, then choose the color you want. Read the tree from top to bottom. Two branches leading to the same flower show which parents to cross.
+- **Market** · Press **Ctrl+3**, choose your server, then click a crop to compare prices. Orbit uses WebView2 to read public listings from Gameta. To post a listing, use the Gameta link in the panel to open your browser.
 - **Language** · In **Auto** mode, Orbit takes up to five samples while the game is in focus, then keeps the selected language for the session. It defaults to English if detection is inconclusive. To switch immediately, open **Ctrl+7 → Orbit language**.
 
 ## Fishing assistance
@@ -122,7 +136,7 @@ If you encounter an Orbit bug, [report it to the project](https://github.com/The
 
 | Problem | What to check |
 | --- | --- |
-| The toolbar is missing | Bring the game to the foreground, close any in-game menus, and check the icons enabled in **Ctrl+7**. |
+| Chat button is missing | Focus the game and press **Ctrl+1**. Check **Show Orbit Chat in game** in **Ctrl+7**. |
 | Hints don’t appear | Close the Orbit panel, check that Windows OCR is enabled, and keep the name or answer choices visible. |
 | Shorts won’t open | Check your internet connection and make sure Chrome or Edge is available. |
 | Orbit doesn’t reel in | Check the fishing toggle in **Ctrl+7**, the Helper status, and the fishing rod icon in the game. If the Helper cannot verify the game version, wait for a compatible update. |

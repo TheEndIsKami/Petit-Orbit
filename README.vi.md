@@ -2,9 +2,9 @@
 
 [🇬🇧 English](README.md) | **🇻🇳 Tiếng Việt**
 
-**Tra cứu ngay trong Petit Planet** · Windows 11 x64 · Tiếng Việt / English
+**Trợ lý tra cứu trong Petit Planet** · Windows 11 x64 · Tiếng Việt và tiếng Anh
 
-Mở cẩm nang ngay trên màn hình game để xem quà hàng xóm thích, tìm cách lai hoa, so giá nông sản hoặc đối chiếu hình trong Vạn Tượng Hội Quán.
+Nhấn **Ctrl+1**, gõ `mua cà tím` rồi nhấn **Enter**. Orbit Chat tìm người bán trên máy chủ của bạn và hiện hình vật phẩm, giá cùng số lượng còn lại ngay trên màn hình game. Bạn cũng có thể hỏi về quà hàng xóm, công thức, hoa và nơi bắt sinh vật.
 
 [**Tải Petit-Orbit.exe**](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest/download/Petit-Orbit.exe) · [Ghi chú phiên bản](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest) · [Báo lỗi](https://github.com/TheEndIsKami/Petit-Orbit/issues)
 
@@ -19,10 +19,24 @@ Petit Orbit là dự án cộng đồng độc lập, không liên kết với n
 
 1. Tải **Petit-Orbit.exe** từ [GitHub Releases](https://github.com/TheEndIsKami/Petit-Orbit/releases/latest). Lưu tệp vào thư mục bạn có quyền ghi để Orbit có thể tự cập nhật.
 2. Mở Petit Planet ở **chế độ cửa sổ** và chạy Orbit bằng quyền thường. Nếu chỉ cần tra cứu, bạn có thể từ chối cài Fishing Helper.
-3. Khi game ở phía trước, giữ **Alt** rồi bấm một biểu tượng để mở bảng. Bấm lại hoặc nhấn **Esc** để đóng.
-4. Nhấn **Ctrl+7** để chọn ngôn ngữ và các biểu tượng muốn hiển thị. Orbit lưu lựa chọn trên máy.
+3. Nhấn **Ctrl+7** để chọn ngôn ngữ và **Máy chủ Chợ**. Mặc định là Châu Á. Chợ Xanh, Tiệm Glenn và Giao dịch dùng chung lựa chọn này. Orbit lưu cài đặt trên máy.
+4. Khi game ở phía trước, nhấn **Ctrl+1** và gõ ngay. Chọn một gợi ý có hình hoặc nhấn **Enter** để gửi. Nhấn **Esc** để đóng bảng và quay lại game.
 
-Ở lần mở đầu tiên, thanh công cụ hiện **Khám phá, Hàng xóm, Hoa và Chợ**. Bạn vẫn mở được Cài đặt bằng **Ctrl+7** nếu đã ẩn hết biểu tượng.
+## Orbit Chat trong phiên bản 2.0
+
+Ở mép màn hình chỉ còn nút Chat. Nếu quen dùng phím tắt, bạn có thể ẩn nút này trong **Ctrl+7**.
+
+| Thử gõ | Orbit sẽ hiển thị |
+| --- | --- |
+| `mua ca tim` | Các tin bán cà tím trên trang hiện tại. Hạt giống được tra riêng. |
+| `mua ghế công cộng đường phố` | Giá và nơi bán tại Tiệm Glenn khi có hàng. |
+| `Yunguo thích gì?` rồi `Thế ghét gì?` | Quà yêu thích và nhóm đồ nên tránh của cùng hàng xóm. |
+| `Bỏng ngô vị trái cây` | Dụng cụ nấu, thời gian, cấp bếp và nguyên liệu kèm hình. |
+| `Bách hợp mây tím` | Hoa bố mẹ và màu đích, kèm lối mở cây lai. |
+
+Orbit nhận cả tiếng Việt không dấu. Nếu chưa biết tên đầy đủ, hãy thử một chủ đề như `đường phố` hoặc mở **Nhóm** để xem danh mục. Khi tìm mua, chọn **Xem thêm** để xem các tin còn lại trên trang. Nếu không có kết quả, hãy kiểm tra máy chủ và tên chính xác của món đồ.
+
+Orbit xử lý câu hỏi trên máy. Khi tra cứu tin bán, Orbit gửi từ khóa vật phẩm đến Gameta qua WebView2. Giá và số lượng có thể thay đổi trước khi bạn đến nơi.
 
 ## Phím tắt và tính năng
 
@@ -30,13 +44,13 @@ Dùng các phím sau khi cửa sổ game đang ở phía trước.
 
 | Phím mặc định | Tính năng | Bạn có thể làm gì? |
 | --- | --- | --- |
-| **Ctrl+1** | Khám phá | Tra vật phẩm, công thức, nguyên liệu, đảo và mã đổi quà. |
-| **Ctrl+2** | Hàng xóm | Xem sinh nhật, mức thân thiết, quà yêu thích và những món nên tránh. |
-| **Ctrl+3** | Hoa | Chọn màu đích và xem từng cặp hoa cần lai. |
-| **Ctrl+4** | Chợ | So giá, lọc theo máy chủ, xem Tiệm Glenn và tin giao dịch. |
+| **Ctrl+1** hoặc **Ctrl+Space** | Orbit Chat | Mở hoặc đóng Chat. Ô nhập tự nhận bàn phím khi mở. |
+| **Ctrl+2** | Hoa | Xem từng cặp hoa cần lai để tạo màu đích. |
+| **Ctrl+3** | Chợ | So giá ở Chợ Xanh, xem Tiệm Glenn và tin giao dịch. |
+| **Ctrl+4** | Công Thức | Xem cách nấu, nguyên liệu, vật phẩm và mã đổi quà. |
 | **Ctrl+5** | Hôm nay | Theo dõi việc cần làm và đặt hẹn giờ. |
 | **Ctrl+6** | Săn bắt | Tra cứu sinh vật và theo dõi bộ sưu tập. |
-| **Ctrl+7** | Cài đặt | Chọn ngôn ngữ, thanh công cụ, nhận diện chữ và hỗ trợ câu cá. |
+| **Ctrl+7** | Cài đặt | Chọn máy chủ, ngôn ngữ, nút Chat, OCR và hỗ trợ câu cá. |
 | **F9** | Bảng Orbit | Mở hoặc thu bảng điều khiển. |
 | **F10** | YouTube Shorts | Mở hoặc đóng trình phát. |
 | **↑ / ↓** | Chuyển video | Xem video trước hoặc tiếp theo khi Shorts đang mở. |
@@ -50,7 +64,7 @@ Dùng các phím sau khi cửa sổ game đang ở phía trước.
 
 Khi nhận ra tên hàng xóm, Orbit hiện hình các món quà yêu thích cùng những nhóm đồ họ thích hoặc muốn tránh. Nếu bình tim xuất hiện, Orbit đọc số trên bình và lưu kết quả gần nhất theo từng hàng xóm và hành tinh.
 
-**Tim xám** nghĩa là Orbit chưa đọc được mức thân thiết. Hãy trò chuyện với hàng xóm đó và chờ đến khi bình tim xuất hiện. Bạn có thể xem lại kết quả trong **Ctrl+2**.
+**Tim xám** nghĩa là Orbit chưa đọc được mức thân thiết. Hãy trò chuyện với hàng xóm đó và chờ đến khi bình tim xuất hiện.
 
 ### Hỏi đáp Vạn Tượng Hội Quán
 
@@ -62,9 +76,9 @@ Nếu có một hình khớp đủ rõ với đề bài, Orbit viền xanh hình
 
 ## Mẹo tra cứu
 
-- **Mã đổi quà** · Vào **Ctrl+1 → Mã đổi**. Chấm đỏ báo có mã chưa đánh dấu đã đổi. **Sao chép** sẽ đánh dấu mã đã đổi trên hành tinh hiện tại. Bạn vẫn cần dán mã vào **Cài đặt → Tài khoản → Mã đổi** trong game. Nếu đổi thất bại, bỏ dấu **Đã đổi** trong Orbit.
-- **Lai hoa** · Vào **Ctrl+3**, chọn loài và màu muốn tạo. Đọc cây từ trên xuống. Hai nhánh nối vào cùng một bông cho biết cặp hoa bố mẹ cần dùng.
-- **Chợ** · Vào **Ctrl+4**, chọn máy chủ rồi bấm vào loại nông sản muốn so giá. Orbit dùng WebView2 để đọc tin công khai từ Gameta. Khi cần đăng tin, chọn **Đăng / chia sẻ trên Gameta** để mở trình duyệt. Giá đã lưu vẫn xem được khi ngoại tuyến.
+- **Mã đổi quà** · Vào **Ctrl+4 → Mã đổi**. Chấm đỏ báo có mã chưa đánh dấu đã đổi. **Sao chép** sẽ đánh dấu mã đã đổi trên hành tinh hiện tại. Bạn vẫn cần dán mã vào **Cài đặt → Tài khoản → Mã đổi** trong game. Nếu đổi thất bại, bỏ dấu **Đã đổi** trong Orbit.
+- **Lai hoa** · Vào **Ctrl+2**, chọn loài và màu muốn tạo. Đọc cây từ trên xuống. Hai nhánh nối vào cùng một bông cho biết cặp hoa bố mẹ cần dùng.
+- **Chợ** · Vào **Ctrl+3**, chọn máy chủ rồi bấm vào loại nông sản muốn so giá. Orbit dùng WebView2 để đọc tin công khai từ Gameta. Khi cần đăng tin, chọn **Đăng / chia sẻ trên Gameta** để mở trình duyệt.
 - **Ngôn ngữ** · Ở chế độ **Tự động**, Orbit lấy tối đa năm mẫu lúc game ở phía trước rồi giữ nguyên ngôn ngữ đến hết phiên. Nếu không xác định được, Orbit dùng tiếng Anh. Muốn đổi ngay, vào **Ctrl+7 → Ngôn ngữ Orbit**.
 
 ## Hỗ trợ câu cá
@@ -122,7 +136,7 @@ Nếu gặp lỗi của Orbit, bạn có thể [gửi báo cáo cho dự án](ht
 
 | Hiện tượng | Cách kiểm tra |
 | --- | --- |
-| Không thấy thanh công cụ | Đưa game lên trước, thoát menu trong game và kiểm tra các biểu tượng đã bật trong **Ctrl+7**. |
+| Không thấy nút Chat | Đưa game lên trước và nhấn **Ctrl+1**. Kiểm tra **Hiện nút Orbit Chat trong game** ở **Ctrl+7**. |
 | Gợi ý không xuất hiện | Đóng bảng Orbit, kiểm tra **Quét chữ bằng Windows OCR** và giữ tên hoặc đáp án hiển thị rõ. |
 | Không mở được Shorts | Kiểm tra kết nối mạng và Chrome hoặc Edge trên máy. |
 | Không tự giật câu | Kiểm tra công tắc trong **Ctrl+7**, trạng thái Helper và biểu tượng cần câu trong game. Nếu Helper báo chưa xác minh được phiên bản game, hãy chờ bản cập nhật tương thích. |
